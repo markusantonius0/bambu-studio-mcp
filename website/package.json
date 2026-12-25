@@ -1,0 +1,16 @@
+{
+  "name": "bambu-studio-mcp-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Optional phone website for Bambu Studio MCP",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}

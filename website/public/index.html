@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="system">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f5f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171e26" media="(prefers-color-scheme: dark)">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Printer">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Printer</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/theme.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="brand"><img class="brand-mark" src="/icon.svg" alt=""><span class="brand-name" id="brand-name">Printer</span></span>
+      <span class="conn" id="conn" title="Live updates"><span class="conn-dot" aria-hidden="true"></span><span id="conn-text">Connecting…</span></span>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- ============================== Printer ============================== -->
+    <section class="view" id="view-printer" aria-labelledby="t-printer">
+      <div class="view-head">
+        <h1 class="headline" id="t-printer">Printer</h1>
+        <button class="btn btn--icon" id="refresh" type="button" aria-label="Refresh status">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <article class="panel hero" id="hero" aria-live="polite">
+        <div class="hero-top">
+          <span class="pill" id="state-pill">…</span>
+          <span class="muted small" id="updated"></span>
+        </div>
+        <h2 class="hero-job" id="hero-job">Checking the printer…</h2>
+        <div class="bar" id="hero-bar" hidden><div class="bar-fill" id="hero-fill"></div></div>
+        <dl class="stats" id="hero-stats" hidden>
+          <div><dt>Progress</dt><dd id="s-pct">–</dd></div>
+          <div><dt>Layer</dt><dd id="s-layer">–</dd></div>
+          <div><dt>Left</dt><dd id="s-left">–</dd></div>
+          <div><dt>Done at</dt><dd id="s-finish">–</dd></div>
+        </dl>
+        <p class="note" id="hero-note" hidden></p>
+        <div class="btn-row" id="print-controls" hidden>
+          <button class="btn" id="btn-pause" type="button">Pause</button>
+          <button class="btn" id="btn-resume" type="button" hidden>Resume</button>
+          <button class="btn btn--danger" id="btn-cancel" type="button">Cancel print</button>
+        </div>
+        <div class="btn-row" id="power-row" hidden>
+          <button class="cap cap--small" id="btn-power-on" type="button"><span class="cap-top">Turn printer on</span></button>
+        </div>
+      </article>
+
+      <ul class="alerts" id="alerts"></ul>
+      <button class="btn btn--small" id="alerts-clear" type="button" hidden>Dismiss messages</button>
+
+      <article class="panel camera" aria-labelledby="t-cam">
+        <div class="panel-head">
+          <h2 class="panel-title" id="t-cam">Camera</h2>
+          <button class="btn btn--small" id="cam-refresh" type="button">Take picture</button>
+        </div>
+        <button class="cam-frame" id="cam-frame" type="button" aria-label="Open the camera picture full size">
+          <img id="cam-img" alt="Printer camera" hidden>
+          <span class="cam-empty" id="cam-empty">Tap “Take picture” for a camera view. It switches the light on briefly if it's dark.</span>
+        </button>
+        <p class="muted small" id="cam-time"></p>
+      </article>
+
+      <article class="panel" aria-labelledby="t-temps">
+        <h2 class="panel-title" id="t-temps">Temperatures</h2>
+        <div class="temps" id="temps"></div>
+        <p class="hint" id="temps-hint">Tap one to set its temperature.</p>
+      </article>
+    </section>
+
+    <!-- ============================== Queue ============================== -->
+    <section class="view" id="view-queue" aria-labelledby="t-queue" hidden>
+      <div class="view-head">
+        <h1 class="headline" id="t-queue">Queue</h1>
+        <button class="btn btn--small" id="queue-clear" type="button" hidden>Clear finished</button>
+      </div>
+      <p class="lede small-lede">Prints you've said yes to. Start one now, when the printer is free, or at a set time. Before every start the camera checks the plate is on and empty.</p>
+      <p class="empty" id="queue-empty">Nothing queued. Add a sliced job from <a href="#jobs">Jobs</a>.</p>
+      <ol class="cards" id="queue-list"></ol>
+    </section>
+
+    <!-- ============================== Jobs ============================== -->
+    <section class="view" id="view-jobs" aria-labelledby="t-jobs" hidden>
+      <h1 class="headline" id="t-jobs">Jobs</h1>
+
+      <article class="panel" aria-labelledby="t-new">
+        <h2 class="panel-title" id="t-new">Slice a model</h2>
+        <form id="slice-form" novalidate>
+          <label class="drop" id="drop">
+            <input type="file" id="model-file" accept=".stl,.3mf,.obj,.step,.stp">
+            <span class="drop-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M16 4 4 10v12l12 6 12-6V10L16 4Zm0 0v12m0 0 12-6M16 16 4 10m12 6v12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="drop-text">
+              <strong id="model-name">Choose a model</strong>
+              <span id="model-info">STL, 3MF, OBJ or STEP, up to 100 MB. Slicing never starts a print.</span>
+            </span>
+          </label>
+          <div class="fields">
+            <div class="field field--wide" id="f-project" hidden>
+              <label class="check"><input type="checkbox" id="o-project" checked> Use the project's own settings <span class="hint-inline">(MakerWorld or Studio 3MF made for this printer)</span></label>
+            </div>
+            <div class="field" data-hide-project>
+              <label for="o-process">Quality</label>
+              <select id="o-process"></select>
+            </div>
+            <div class="field" data-hide-project>
+              <label for="o-filament">Filament</label>
+              <select id="o-filament"></select>
+            </div>
+            <div class="field">
+              <label for="o-plate">Plate</label>
+              <select id="o-plate"></select>
+            </div>
+            <div class="field" data-hide-project>
+              <label for="o-infill">Infill <span class="opt">optional</span></label>
+              <div class="unit"><input id="o-infill" type="number" inputmode="numeric" min="0" max="100" step="5" placeholder="15"><span>%</span></div>
+            </div>
+            <div class="field field--wide checks" data-hide-project>
+              <label class="check"><input type="checkbox" id="o-supports"> Supports</label>
+              <label class="check"><input type="checkbox" id="o-brim"> Brim</label>
+              <label class="check"><input type="checkbox" id="o-asis"> Keep orientation</label>
+            </div>
+            <div class="field field--wide">
+              <label for="o-notes">Notes for your AI <span class="opt">optional</span></label>
+              <textarea id="o-notes" rows="3" maxlength="2000" placeholder="Anything else, e.g. 4 walls, 0.12 mm layers, fuzzy skin on the sides"></textarea>
+              <p class="field-hint">With notes, your AI slices it in a new chat so you can talk it through.</p>
+            </div>
+          </div>
+          <p class="form-error" id="slice-error" role="alert" hidden></p>
+          <div class="actions">
+            <button type="submit" class="cap" id="slice-go"><span class="cap-top">Slice</span></button>
+            <div class="progress" id="upload-progress" hidden>
+              <div class="progress-bar"><div class="progress-fill" id="upload-fill"></div></div>
+              <span id="upload-text">Uploading…</span>
+            </div>
+          </div>
+        </form>
+      </article>
+
+      <ul class="cards" id="slicing"></ul>
+
+      <h2 class="section-title">Sliced jobs</h2>
+      <p class="empty" id="jobs-empty" hidden>No sliced jobs yet.</p>
+      <ul class="cards" id="jobs-list"></ul>
+      <button class="btn" id="jobs-more" type="button" hidden>Show more</button>
+    </section>
+
+    <!-- ============================== Chat ============================== -->
+    <section class="view view--chat" id="view-chat" aria-labelledby="t-chat" hidden>
+      <div class="view-head">
+        <h1 class="headline" id="t-chat">Chat</h1>
+        <button class="btn btn--small" id="chat-new" type="button">New chat</button>
+      </div>
+      <div class="chat" id="chat" aria-live="polite">
+        <div class="chat-intro" id="chat-intro">
+          <p>Ask about the printer: how a print looks, find a model on MakerWorld, slice something, or change a setting. Prints, cancelling and heating wait for your tap.</p>
+          <p id="chat-setup" hidden><a class="btn btn--primary btn--small" href="#settings">Choose an AI in Settings</a></p>
+          <div class="chips" id="chips">
+            <button class="chip" type="button">How's my print looking?</button>
+            <button class="chip" type="button">Is the build plate clear?</button>
+            <button class="chip" type="button">Find a phone stand on MakerWorld</button>
+            <button class="chip" type="button">Preheat for PETG</button>
+          </div>
+        </div>
+        <ol class="msgs" id="msgs"></ol>
+      </div>
+      <form class="composer" id="composer">
+        <label for="chat-input" class="sr-only">Message</label>
+        <textarea id="chat-input" rows="1" placeholder="Message…" autocomplete="off" enterkeyhint="send"></textarea>
+        <button class="send" id="chat-send" type="submit" aria-label="Send">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="send send--stop" id="chat-stop" type="button" aria-label="Stop" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2" fill="currentColor"/></svg>
+        </button>
+      </form>
+    </section>
+
+    <!-- ============================== Settings ============================== -->
+    <section class="view" id="view-settings" aria-labelledby="t-settings" hidden>
+      <h1 class="headline" id="t-settings">Settings</h1>
+
+      <article class="panel" id="panel-power" aria-labelledby="t-power" hidden>
+        <h2 class="panel-title" id="t-power">Power</h2>
+        <p class="hint" id="plug-state">Smart plug: –</p>
+        <div class="btn-row">
+          <button class="btn" type="button" data-power="on">Turn on</button>
+          <button class="btn" type="button" data-power="off">Turn off</button>
+          <button class="btn" type="button" data-power="restart">Restart</button>
+        </div>
+        <p class="hint">Off and restart wait for the nozzle to cool below 50 °C, and are refused while a print runs or is paused.</p>
+      </article>
+
+      <article class="panel" aria-labelledby="t-heat">
+        <h2 class="panel-title" id="t-heat">Preheat</h2>
+        <div class="btn-row">
+          <button class="btn" type="button" data-preheat="65">Bed for PLA, 65 °C</button>
+          <button class="btn" type="button" data-preheat="70">Bed for PETG, 70 °C</button>
+          <button class="btn" type="button" data-preheat="0">All heaters off</button>
+        </div>
+      </article>
+
+      <article class="panel" aria-labelledby="t-defaults">
+        <h2 class="panel-title" id="t-defaults">Slicing defaults</h2>
+        <form id="settings-form" class="fields fields--tight">
+          <div class="field">
+            <label for="d-process">Quality</label>
+            <select id="d-process"></select>
+          </div>
+          <div class="field">
+            <label for="d-filament">Filament</label>
+            <select id="d-filament"></select>
+          </div>
+          <div class="field">
+            <label for="d-plate">Plate</label>
+            <select id="d-plate"></select>
+          </div>
+          <div class="field field--wide checks">
+            <label class="check"><input type="checkbox" id="d-supports"> Supports on</label>
+            <label class="check"><input type="checkbox" id="d-brim"> Brim on</label>
+          </div>
+        </form>
+      </article>
+
+      <article class="panel" aria-labelledby="t-ai">
+        <h2 class="panel-title" id="t-ai">AI for the chat</h2>
+        <p class="hint">Online ones need an API key from their website and bill you for use. Keys are kept encrypted on the PC. What you write, and pictures from the printer's camera, go to the one you choose.</p>
+        <form class="fields fields--tight" id="ai-form">
+          <div class="field"><label for="ai-provider">AI</label><select id="ai-provider"></select></div>
+          <div class="field" id="f-ai-url" hidden><label for="ai-url">Address</label><input id="ai-url" type="url" autocomplete="off" spellcheck="false"></div>
+          <div class="field" id="f-ai-key" hidden><label for="ai-key">API key</label><input id="ai-key" type="password" autocomplete="off" spellcheck="false"></div>
+          <div class="btn-row field--wide"><button class="btn btn--primary" id="ai-connect" type="submit">Connect</button></div>
+        </form>
+        <div class="fields fields--tight" id="ai-connected" hidden>
+          <div class="field"><label for="ai-model">Model</label><select id="ai-model"></select></div>
+          <div class="btn-row field--wide"><button class="btn" id="ai-test" type="button">Test</button></div>
+        </div>
+        <p class="hint" id="ai-state" aria-live="polite"></p>
+      </article>
+
+      <article class="panel" aria-labelledby="t-app">
+        <h2 class="panel-title" id="t-app">App</h2>
+        <div class="fields fields--tight">
+          <div class="field">
+            <label for="d-theme">Appearance</label>
+            <select id="d-theme">
+              <option value="system">Match device</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </div>
+        </div>
+        <div class="btn-row"><button class="btn" id="logout" type="button">Sign out</button></div>
+        <p class="hint" id="settings-saved" aria-live="polite"></p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Not made by or connected to Bambu Lab.</p>
+  </footer>
+
+  <nav class="tabs" aria-label="Sections">
+    <a class="tab" href="#printer" data-view="printer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v4H4zM6 8v8m12-8v8M4 20h16M10 8v3l2 2 2-2V8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Printer</span>
+    </a>
+    <a class="tab" href="#queue" data-view="queue">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span>Queue</span><span class="badge" id="queue-badge" hidden></span>
+    </a>
+    <a class="tab" href="#jobs" data-view="jobs">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8v8l9 5 9-5V8l-9-5Zm0 0v9m0 0 9-4m-9 4L3 8m9 4v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <span>Jobs</span>
+    </a>
+    <a class="tab" href="#chat" data-view="chat">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <span>Chat</span>
+    </a>
+    <a class="tab" href="#settings" data-view="settings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10m4 0h2M4 17h4m4 0h8M16 5v4M10 15v4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span>Settings</span>
+    </a>
+  </nav>
+
+  <!-- Dialogs -->
+  <dialog class="sheet" id="dlg">
+    <form method="dialog" class="sheet-inner" id="dlg-form">
+      <h2 class="sheet-title" id="dlg-title"></h2>
+      <div class="sheet-body" id="dlg-body"></div>
+      <p class="form-error" id="dlg-error" role="alert" hidden></p>
+      <div class="btn-row sheet-actions" id="dlg-actions"></div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

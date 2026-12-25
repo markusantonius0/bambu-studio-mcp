@@ -1,0 +1,32 @@
+[project]
+name = "bambu-studio-mcp"
+version = "1.0.0"
+description = "Slice, print and watch a Bambu Lab printer from any AI app, through Bambu Studio on Windows. Not made by Bambu Lab."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.3.0",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
+    "pywinauto>=0.6.9",
+    "scipy>=1.18.1",
+    "trimesh>=5.2.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "markdown>=3.11.5",
+    "pytest>=9.2.0",
+]
+
+[tool.uv.build-backend]
+module-name = "bambu_mcp"
+
+[tool.pytest.ini_options]
+pythonpath = ["tests"]

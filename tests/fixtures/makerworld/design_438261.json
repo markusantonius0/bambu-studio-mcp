@@ -1,0 +1,956 @@
+{
+ "id": 438261,
+ "title": "Cable clips (A1, A1 mini without AMS)",
+ "likeCount": 10745,
+ "downloadCount": 49280,
+ "printCount": 21287,
+ "license": "Standard Digital File License",
+ "nsfw": false,
+ "isExclusive": false,
+ "isPointRedeemable": false,
+ "tags": [
+  "clips",
+  "a1 mini",
+  "cable",
+  "printer",
+  "teflon",
+  "tube"
+ ],
+ "paidSetting": {
+  "isPaid": false
+ },
+ "designCreator": {
+  "name": "A Designer"
+ },
+ "coverUrl": "https://makerworld.bblmw.com/makerworld/model/picture.png",
+ "summary": "<p>The simplest clip.</p><p>Prints flat &amp; fast.</p>",
+ "instances": [
+  {
+   "id": 343656,
+   "title": "0.2mm layer, 2 walls, 20% infill",
+   "prediction": 534,
+   "weight": 1,
+   "needAms": false,
+   "isDefault": false,
+   "downloadCount": 34084,
+   "printCount": 11746,
+   "instanceFilaments": [
+    {
+     "type": "PLA",
+     "color": "#00AE42",
+     "usedG": "1"
+    }
+   ],
+   "pictures": [
+    {
+     "url": "https://makerworld.bblmw.com/makerworld/model/picture.png"
+    }
+   ],
+   "extention": {
+    "modelInfo": {
+     "compatibility": {
+      "devModelName": "N1",
+      "devProductName": "A1 mini",
+      "nozzleDiameter": 0.4
+     },
+     "otherCompatibility": [
+      {
+       "devModelName": "C12",
+       "devProductName": "P1S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C11",
+       "devProductName": "P1P",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P002",
+       "devProductName": "X1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P001",
+       "devProductName": "X1 Carbon",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C13",
+       "devProductName": "X1E",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N2S",
+       "devProductName": "A1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1D",
+       "devProductName": "H2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1E",
+       "devProductName": "H2D Pro",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1S",
+       "devProductName": "H2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N7",
+       "devProductName": "P2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1C2",
+       "devProductName": "H2C",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N6",
+       "devProductName": "X2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N9",
+       "devProductName": "A2L",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N10",
+       "devProductName": "H3C",
+       "nozzleDiameter": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 1181537,
+   "title": "6x clips @ 0.28mm layer, 2 walls, 25% infill",
+   "prediction": 594,
+   "weight": 2,
+   "needAms": false,
+   "isDefault": false,
+   "downloadCount": 16430,
+   "printCount": 7292,
+   "instanceFilaments": [
+    {
+     "type": "PLA",
+     "color": "#00AE42",
+     "usedG": "2"
+    }
+   ],
+   "pictures": [
+    {
+     "url": "https://makerworld.bblmw.com/makerworld/model/picture.png"
+    }
+   ],
+   "extention": {
+    "modelInfo": {
+     "compatibility": {
+      "devModelName": "N1",
+      "devProductName": "A1 mini",
+      "nozzleDiameter": 0.4
+     },
+     "otherCompatibility": [
+      {
+       "devModelName": "C12",
+       "devProductName": "P1S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C11",
+       "devProductName": "P1P",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P002",
+       "devProductName": "X1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P001",
+       "devProductName": "X1 Carbon",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C13",
+       "devProductName": "X1E",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N2S",
+       "devProductName": "A1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1D",
+       "devProductName": "H2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1E",
+       "devProductName": "H2D Pro",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1S",
+       "devProductName": "H2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N7",
+       "devProductName": "P2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1C2",
+       "devProductName": "H2C",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N6",
+       "devProductName": "X2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N9",
+       "devProductName": "A2L",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N10",
+       "devProductName": "H3C",
+       "nozzleDiameter": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 2386821,
+   "title": "4x clips with default settings",
+   "prediction": 687,
+   "weight": 1,
+   "needAms": false,
+   "isDefault": false,
+   "downloadCount": 1567,
+   "printCount": 733,
+   "instanceFilaments": [
+    {
+     "type": "PLA",
+     "color": "#00AE42",
+     "usedG": "1"
+    }
+   ],
+   "pictures": [
+    {
+     "url": "https://makerworld.bblmw.com/makerworld/model/picture.png"
+    }
+   ],
+   "extention": {
+    "modelInfo": {
+     "compatibility": {
+      "devModelName": "N1",
+      "devProductName": "A1 mini",
+      "nozzleDiameter": 0.4
+     },
+     "otherCompatibility": [
+      {
+       "devModelName": "N2S",
+       "devProductName": "A1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1E",
+       "devProductName": "H2D Pro",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C11",
+       "devProductName": "P1P",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1S",
+       "devProductName": "H2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C12",
+       "devProductName": "P1S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C13",
+       "devProductName": "X1E",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1D",
+       "devProductName": "H2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P001",
+       "devProductName": "X1 Carbon",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P002",
+       "devProductName": "X1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N7",
+       "devProductName": "P2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1C2",
+       "devProductName": "H2C",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N6",
+       "devProductName": "X2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N9",
+       "devProductName": "A2L",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N10",
+       "devProductName": "H3C",
+       "nozzleDiameter": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 443766,
+   "title": "0.2mm layer, 2 walls, 20% infill",
+   "prediction": 622,
+   "weight": 2,
+   "needAms": false,
+   "isDefault": false,
+   "downloadCount": 449,
+   "printCount": 228,
+   "instanceFilaments": [
+    {
+     "type": "PLA",
+     "color": "#00AE42",
+     "usedG": "2"
+    }
+   ],
+   "pictures": [
+    {
+     "url": "https://makerworld.bblmw.com/makerworld/model/picture.png"
+    }
+   ],
+   "extention": {
+    "modelInfo": {
+     "compatibility": {
+      "devModelName": "N1",
+      "devProductName": "A1 mini",
+      "nozzleDiameter": 0.4
+     },
+     "otherCompatibility": [
+      {
+       "devModelName": "C12",
+       "devProductName": "P1S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C11",
+       "devProductName": "P1P",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P002",
+       "devProductName": "X1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P001",
+       "devProductName": "X1 Carbon",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C13",
+       "devProductName": "X1E",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N2S",
+       "devProductName": "A1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1D",
+       "devProductName": "H2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1E",
+       "devProductName": "H2D Pro",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1S",
+       "devProductName": "H2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N7",
+       "devProductName": "P2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1C2",
+       "devProductName": "H2C",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N6",
+       "devProductName": "X2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N9",
+       "devProductName": "A2L",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N10",
+       "devProductName": "H3C",
+       "nozzleDiameter": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 2392988,
+   "title": "prints 4 once. SPEED AND STRENGTH!  (0.24 layer Hight)",
+   "prediction": 738,
+   "weight": 1,
+   "needAms": false,
+   "isDefault": false,
+   "downloadCount": 2408,
+   "printCount": 1004,
+   "instanceFilaments": [
+    {
+     "type": "PLA",
+     "color": "#00AE42",
+     "usedG": "1"
+    }
+   ],
+   "pictures": [
+    {
+     "url": "https://makerworld.bblmw.com/makerworld/model/picture.png"
+    }
+   ],
+   "extention": {
+    "modelInfo": {
+     "compatibility": {
+      "devModelName": "N1",
+      "devProductName": "A1 mini",
+      "nozzleDiameter": 0.4
+     },
+     "otherCompatibility": [
+      {
+       "devModelName": "O1E",
+       "devProductName": "H2D Pro",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1S",
+       "devProductName": "H2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P001",
+       "devProductName": "X1 Carbon",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C13",
+       "devProductName": "X1E",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C12",
+       "devProductName": "P1S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N2S",
+       "devProductName": "A1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N7",
+       "devProductName": "P2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C11",
+       "devProductName": "P1P",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P002",
+       "devProductName": "X1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1C2",
+       "devProductName": "H2C",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1D",
+       "devProductName": "H2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N6",
+       "devProductName": "X2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N9",
+       "devProductName": "A2L",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N10",
+       "devProductName": "H3C",
+       "nozzleDiameter": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 1752733,
+   "title": "PETG Clips   0.2mm layer, 2 walls, 20% infill",
+   "prediction": 686,
+   "weight": 1,
+   "needAms": false,
+   "isDefault": false,
+   "downloadCount": 404,
+   "printCount": 275,
+   "instanceFilaments": [
+    {
+     "type": "PETG",
+     "color": "#00AE42",
+     "usedG": "1"
+    }
+   ],
+   "pictures": [
+    {
+     "url": "https://makerworld.bblmw.com/makerworld/model/picture.png"
+    }
+   ],
+   "extention": {
+    "modelInfo": {
+     "compatibility": {
+      "devModelName": "N1",
+      "devProductName": "A1 mini",
+      "nozzleDiameter": 0.4
+     },
+     "otherCompatibility": [
+      {
+       "devModelName": "C11",
+       "devProductName": "P1P",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P002",
+       "devProductName": "X1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1D",
+       "devProductName": "H2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C12",
+       "devProductName": "P1S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P001",
+       "devProductName": "X1 Carbon",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N2S",
+       "devProductName": "A1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C13",
+       "devProductName": "X1E",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1E",
+       "devProductName": "H2D Pro",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1S",
+       "devProductName": "H2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N7",
+       "devProductName": "P2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1C2",
+       "devProductName": "H2C",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N6",
+       "devProductName": "X2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N9",
+       "devProductName": "A2L",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N10",
+       "devProductName": "H3C",
+       "nozzleDiameter": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 410389,
+   "title": "0.6mm nozzle, 0.3mm layer, 2 walls, 15% infill",
+   "prediction": 420,
+   "weight": 1,
+   "needAms": false,
+   "isDefault": false,
+   "downloadCount": 315,
+   "printCount": 60,
+   "instanceFilaments": [
+    {
+     "type": "PLA",
+     "color": "#FFFFFF",
+     "usedG": "1"
+    }
+   ],
+   "pictures": [
+    {
+     "url": "https://makerworld.bblmw.com/makerworld/model/picture.png"
+    }
+   ],
+   "extention": {
+    "modelInfo": {
+     "compatibility": {
+      "devModelName": "N1",
+      "devProductName": "A1 mini",
+      "nozzleDiameter": 0.6
+     },
+     "otherCompatibility": [
+      {
+       "devModelName": "C12",
+       "devProductName": "P1S",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "C11",
+       "devProductName": "P1P",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "BL-P002",
+       "devProductName": "X1",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "BL-P001",
+       "devProductName": "X1 Carbon",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "C13",
+       "devProductName": "X1E",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "N2S",
+       "devProductName": "A1",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "O1D",
+       "devProductName": "H2D",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "O1E",
+       "devProductName": "H2D Pro",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "O1S",
+       "devProductName": "H2S",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "N7",
+       "devProductName": "P2S",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "O1C2",
+       "devProductName": "H2C",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "N6",
+       "devProductName": "X2D",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "N9",
+       "devProductName": "A2L",
+       "nozzleDiameter": 0.6
+      },
+      {
+       "devModelName": "N10",
+       "devProductName": "H3C",
+       "nozzleDiameter": 0.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 2018042,
+   "title": "Smooth",
+   "prediction": 842,
+   "weight": 1,
+   "needAms": false,
+   "isDefault": false,
+   "downloadCount": 74,
+   "printCount": 56,
+   "instanceFilaments": [
+    {
+     "type": "PLA",
+     "color": "#000000",
+     "usedG": "1"
+    }
+   ],
+   "pictures": [
+    {
+     "url": "https://makerworld.bblmw.com/makerworld/model/picture.png"
+    }
+   ],
+   "extention": {
+    "modelInfo": {
+     "compatibility": {
+      "devModelName": "N1",
+      "devProductName": "A1 mini",
+      "nozzleDiameter": 0.4
+     },
+     "otherCompatibility": [
+      {
+       "devModelName": "O1S",
+       "devProductName": "H2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1C2",
+       "devProductName": "H2C",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1E",
+       "devProductName": "H2D Pro",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P001",
+       "devProductName": "X1 Carbon",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N2S",
+       "devProductName": "A1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C13",
+       "devProductName": "X1E",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C12",
+       "devProductName": "P1S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P002",
+       "devProductName": "X1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1D",
+       "devProductName": "H2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N7",
+       "devProductName": "P2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C11",
+       "devProductName": "P1P",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N6",
+       "devProductName": "X2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N9",
+       "devProductName": "A2L",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N10",
+       "devProductName": "H3C",
+       "nozzleDiameter": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 2018047,
+   "title": "Speedy",
+   "prediction": 556,
+   "weight": 1,
+   "needAms": false,
+   "isDefault": false,
+   "downloadCount": 31,
+   "printCount": 6,
+   "instanceFilaments": [
+    {
+     "type": "PLA",
+     "color": "#000000",
+     "usedG": "1"
+    }
+   ],
+   "pictures": [
+    {
+     "url": "https://makerworld.bblmw.com/makerworld/model/picture.png"
+    }
+   ],
+   "extention": {
+    "modelInfo": {
+     "compatibility": {
+      "devModelName": "N1",
+      "devProductName": "A1 mini",
+      "nozzleDiameter": 0.4
+     },
+     "otherCompatibility": [
+      {
+       "devModelName": "C12",
+       "devProductName": "P1S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1E",
+       "devProductName": "H2D Pro",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1S",
+       "devProductName": "H2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1C2",
+       "devProductName": "H2C",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N7",
+       "devProductName": "P2S",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C13",
+       "devProductName": "X1E",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "C11",
+       "devProductName": "P1P",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P002",
+       "devProductName": "X1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "O1D",
+       "devProductName": "H2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N2S",
+       "devProductName": "A1",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "BL-P001",
+       "devProductName": "X1 Carbon",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N6",
+       "devProductName": "X2D",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N9",
+       "devProductName": "A2L",
+       "nozzleDiameter": 0.4
+      },
+      {
+       "devModelName": "N10",
+       "devProductName": "H3C",
+       "nozzleDiameter": 0.4
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

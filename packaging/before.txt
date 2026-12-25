@@ -1,0 +1,9 @@
+Bambu Studio MCP lets an AI app of your choice slice, print and watch your Bambu Lab printer, through Bambu Studio on this PC.
+
+Before you go on:
+
+- Bambu Studio has to be installed and signed in. If it isn't yet, setup helps you with that.
+- After installing, setup opens in your browser. It connects your printer, helps you calibrate it, and adds it to your AI app.
+- A 3D printer gets hot and moves. Stay near it for the first prints, and don't rely on an AI to notice every problem.
+
+This program is not made by or connected to Bambu Lab.
