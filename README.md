@@ -15,7 +15,7 @@ It works on your own Windows PC, through Bambu Studio and your normal Bambu sign
 
 ## Install
 
-1. Download `BambuStudioMCP-Setup.exe` from the Releases page and open it.
+1. Download `BambuStudioMCP-Setup.exe` from the [latest release](https://github.com/markusantonius0/bambu-studio-mcp/releases/latest) and open it.
 2. Windows will probably say "Windows protected your PC", because the installer isn't signed. Choose **More info**, then **Run anyway**. If Smart App Control is switched on, Windows may block it completely. The only way past that is switching Smart App Control off, and that is up to you.
 3. Tick **Include the phone website** if you want it. You can also add it later by running the installer again.
 4. Setup opens in your browser when it's done.
@@ -66,7 +66,7 @@ See the printer, queue prints and chat with an AI from your phone, in your home.
 
 ## Good to know
 
-- **Tested on a real printer: the A1 only.** For the other models, slicing and calibration were tested, but reading and controlling them was not. That is what the printer check is for. If something doesn't work on yours, it stays off and tells you why.
+- **This package has not been tried on a real printer yet.** The program it was made from is used with an A1. For the other models, only slicing and calibration were tested, without a printer. That is what the printer check is for. If something doesn't work on yours, it stays off and tells you why.
 - Not every AI app and online service could be tried either.
 - It opens a second Bambu Studio window and keeps it behind your others. Leave it open.
 - A Bambu Studio update can change things. If something stops working, run **Printer check** again from the Start menu.
